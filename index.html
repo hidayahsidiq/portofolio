@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Portfolio | Bento UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Background Glows -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Dev.<span class="accent">folio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact" class="btn-primary">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero reveal">
+            <div class="status-badge">
+                <span class="pulse"></span> Available for freelance
+            </div>
+            <h1>Creative <span class="text-gradient">Developer</span><br>& Digital Designer.</h1>
+            <p class="subtitle">I build exceptional digital experiences with modern web technologies. Focused on performance, accessibility, and beautiful aesthetics.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#" class="btn-secondary">Download CV</a>
+            </div>
+        </section>
+
+        <!-- Bento Grid Section -->
+        <section id="about" class="bento-grid">
+            <div class="bento-item large glass reveal">
+                <h3>About Me</h3>
+                <p>I'm a full-stack developer with 5+ years of experience crafting scalable web apps. I love turning complex problems into simple, beautiful, and intuitive designs.</p>
+            </div>
+            <div class="bento-item glass reveal">
+                <h3>Tech Stack</h3>
+                <div class="tech-icons">
+                    <i class="fa-brands fa-react" title="React"></i>
+                    <i class="fa-brands fa-node-js" title="Node.js"></i>
+                    <i class="fa-brands fa-python" title="Python"></i>
+                    <i class="fa-brands fa-figma" title="Figma"></i>
+                </div>
+            </div>
+            <div class="bento-item glass reveal">
+                <h3>Experience</h3>
+                <h2 class="big-number">5+</h2>
+                <p>Years in Tech</p>
+            </div>
+            <div class="bento-item wide glass reveal">
+                <h3>Current Focus</h3>
+                <p>Exploring WebGL, AI-driven UI interactions, and advanced micro-frontends.</p>
+            </div>
+            <div class="bento-item glass reveal">
+                <h3>Projects</h3>
+                <h2 class="big-number">40+</h2>
+                <p>Completed</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <h2 class="section-title reveal">Featured Work</h2>
+            <div class="projects-grid">
+                <div class="project-card glass reveal">
+                    <div class="project-img" style="background: linear-gradient(135deg, #4f46e5, #7c3aed);"></div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Next.js, Tailwind, Stripe</p>
+                    </div>
+                </div>
+                <div class="project-card glass reveal">
+                    <div class="project-img" style="background: linear-gradient(135deg, #0ea5e9, #2dd4bf);"></div>
+                    <div class="project-info">
+                        <h3>SaaS Dashboard</h3>
+                        <p>React, D3.js, Node</p>
+                    </div>
+                </div>
+                <div class="project-card glass reveal">
+                    <div class="project-img" style="background: linear-gradient(135deg, #f43f5e, #fb923c);"></div>
+                    <div class="project-info">
+                        <h3>AI Content Generator</h3>
+                        <p>Python, OpenAI, Vue</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer / Contact -->
+        <footer id="contact" class="footer reveal">
+            <h2>Let's work together.</h2>
+            <a href="mailto:hello@example.com" class="email-link">hello@example.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
